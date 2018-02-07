@@ -1,5 +1,3 @@
-Welcome to the jalangi2 wiki!
-
 step 1:
 go to jalangi home and run command 
 
