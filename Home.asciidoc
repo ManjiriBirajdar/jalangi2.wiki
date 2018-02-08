@@ -30,7 +30,7 @@ Go to jalangi_home and run following command:
 node src/js/commands/jalangi.js --inlineIID --inlineSource --analysis src/js/sample_analyses/ChainedAnalyses.js --analysis src/js/runtime/SMemory.js --analysis experiments\find_dynamic_dead_writes_analysis.js experiments\dead_write_prg_1.js
 ----
 
-image::img_1.png[,align="center",width="200",Devonfw, link="img_1.png"]
+image::img_1.png[,align="center",width="600",Devonfw, link="img_1.png"]
 
 === step 2
 
