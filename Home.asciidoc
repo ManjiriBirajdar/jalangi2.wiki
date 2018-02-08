@@ -2,14 +2,26 @@
 
 == Introduction
 
+-- To Do --
+
 === Goal
 
-The goal of this project is to write a Jalangi [1] analysis that will nd dead writes during the execution
+The goal of this project is to write a Jalangi analysis that will nd dead writes during the execution
 of JavaScript programs. The analysis should guarantee that some writes are dead for some possible
 executions of the program. Given a JavaScript program, the output of the project will be the program
 without the dead writes.
 
 == Requirements
+
+. https://nodejs.org/en/[nodejs]
+
+. https://github.com/Samsung/jalangi2[Jalangi 2] and its dependencies
+
+. http://esprima.readthedocs.io/en/4.0/getting-started.html[Esprima]
+
+. https://github.com/estools/estraverse[Estraverse]
+
+. https://github.com/estools/escodegen[Escodegen]
 
 == Usage Guide
 
