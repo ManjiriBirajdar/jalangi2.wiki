@@ -50,7 +50,16 @@ image::img_3.png[,align="center",width="1000",Devonfw, link="img_3.png"]
 
 === step 4
 
-Go to jalangi_home. Run _remove_dead_writes.js_ using following command:
+Install following dependencies:
+
+[source,bash]
+----
+$ npm install esprima
+$ npm install estraverse
+$ npm install escodegen
+----
+
+Then, go to jalangi_home. Run _remove_dead_writes.js_ using following command:
 
 [source,bash]
 ----
