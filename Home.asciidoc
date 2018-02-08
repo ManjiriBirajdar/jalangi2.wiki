@@ -1,0 +1,45 @@
+= Finding Dynamic Dead Writes
+
+== Introduction
+
+== Requirements
+
+== Usage
+
+=== step 1
+
+Go to jalangi_home and run following command: 
+
+[source,bash]
+----
+node src/js/commands/jalangi.js --inlineIID --inlineSource --analysis src/js/sample_analyses/ChainedAnalyses.js --analysis src/js/runtime/SMemory.js --analysis experiments\find_dynamic_dead_writes_analysis.js experiments\dead_write_prg_1.js
+----
+
+=== step 2
+
+Check the file : _dead_writes_location.txt_ in _/experiments_ folder. Open and verify the contents of the file for dead write locations.
+
+=== step 3
+
+Open file _remove_dead_writes.js_ in _/experiments_ folder. Go to function named _getFileNameAndContent()_ and change the _testFileName_ to the test file used in *step 1* .
+
+=== step 4
+
+Go to jalangi_home. Run _remove_dead_writes.js_ using following command:
+
+[source,bash]
+----
+node experiments\remove_dead_writes.js
+----
+
+=== step 5
+
+Go to _/experiments_ folder and check the file _Test_File_Output.js_ for program output without dead writes.
+
+== On Going Improvements
+
+1. Build / script to run multiple files
+
+2. Automate the process for running all test files using python or sh
+
+
