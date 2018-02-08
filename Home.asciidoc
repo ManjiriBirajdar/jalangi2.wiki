@@ -1,12 +1,4 @@
-:toc: macro
-toc::[]
-
-:doctype: book
-:reproducible:
-:source-highlighter: rouge
-:listing-caption: Listing
-
-= Finding Dynamic Dead Writes
+= Finding Dynamic Dead Writes using Jalangi 2
 
 == Introduction
 
@@ -36,9 +28,13 @@ image::img_1.png[,align="center",width="1000",Devonfw, link="img_1.png"]
 
 Check the file : _dead_writes_location.txt_ in _/experiments_ folder. Open and verify the contents of the file for dead write locations.
 
+image::img_2.png[,align="center",width="900",Devonfw, link="img_2.png"]
+
 === step 3
 
 Open file _remove_dead_writes.js_ in _/experiments_ folder. Go to function named _getFileNameAndContent()_ and change the _testFileName_ to the test file used in *step 1* .
+
+image::img_3.png[,align="center",width="1000",Devonfw, link="img_3.png"]
 
 === step 4
 
@@ -49,9 +45,13 @@ Go to jalangi_home. Run _remove_dead_writes.js_ using following command:
 node experiments\remove_dead_writes.js
 ----
 
+image::img_4.png[,align="center",width="1000",Devonfw, link="img_4.png"]
+
 === step 5
 
 Go to _/experiments_ folder and check the file _Test_File_Output.js_ for program output without dead writes.
+
+image::img_5.png[,align="center",width="1000",Devonfw, link="img_5.png"]
 
 == On Going Improvements
 
